@@ -1,0 +1,12 @@
+{
+  "java.project.sourcePaths": [
+    "src",
+    "resources"
+  ],
+  "java.project.outputPath": "out",
+  "java.project.referencedLibraries": [],
+  "files.exclude": {
+    "out": true
+  },
+  "java.debug.settings.onBuildFailureProceed": true
+}

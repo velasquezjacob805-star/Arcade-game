@@ -1,0 +1,13 @@
+# Compiled class output
+out/
+bin/
+*.class
+
+# Secrets / local env
+.env
+.env.local
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+*.log

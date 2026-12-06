@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build StarVanguardGame.jar",
+      "type": "shell",
+      "command": "./build.sh",
+      "windows": {
+        "command": "powershell -ExecutionPolicy Bypass -File build.ps1"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
